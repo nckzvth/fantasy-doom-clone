@@ -1,0 +1,29 @@
+The following works in this package are released to the Public Domain, CC0 1.0, or are free of known copyright restrictions https://creativecommons.org/publicdomain/zero/1.0/
+
+- keys and wooden planks released with this package by the artist https://opengameart.org/content/4-color-dawnbringer-icons-for-adventurerpg
+- by Eric Duhamel (OptimusDu) https://opengameart.org/users/optimusdu
+- I release these original icons under CC0 1.0
+
+- acorn, arrows, axes, bottles, bows, bread, coins, fire, mirror, moon, torch, and spyglass from "420 Pixel Art Icons for RPG" https://www.deviantart.com/7soul1/art/420-Pixel-Art-Icons-for-RPG-129892453
+- by 7Soul1 https://www.deviantart.com/7soul1
+- "Public Domain
+This work is free of known copyright restrictions.."
+- recolored and edited for a limited size and palette
+
+- glove, ring, rock, shield, and whip from "Dungeon Crawl 32x32 tiles" http://opengameart.org/content/dungeon-crawl-32x32-tiles
+- by chris Hamons (maintainer)
+- http://code.google.com/p/crawl-tiles/
+- http://rltiles.sourceforge.net/
+- recolored for a limited palette
+
+- shovel from "Shovel" https://opengameart.org/content/shovel-1
+- "Created by laabadon & Jordan Irwin (AntumDeluge)"
+- recolored for a limited palette
+
+- compass from "CC0 Tool Icons" https://opengameart.org/content/cc0-tool-icons
+- by AntumDeluge https://opengameart.org/users/antumdeluge
+- recolored and edited for a limited palette
+
+- bomb from "Icons: Items 1" https://opengameart.org/node/77305
+- by thekingphoenix https://opengameart.org/users/thekingphoenix
+- recolored for a limited palette

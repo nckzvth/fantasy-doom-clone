@@ -1,0 +1,15 @@
+The following works in this package are released under CC-BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+
+- wooden stick and spellbook icons from Heroine Dusk https://github.com/clintbellanger/heroine-dusk
+- "Heroine Dusk is created by Clint Bellanger http://clintbellanger.net"
+- "The visual art for Heroine Dusk is released under CC-BY-SA 3.0, with later versions permitted."
+
+- parchment and treasure map from "Recolor all the items!!!" https://opengameart.org/content/recolor-all-the-items
+- by Priorblue https://opengameart.org/users/priorblue
+- and "32x32 fantasy tileset" https://opengameart.org/content/32x32-fantasy-tileset
+- by Jerom https://opengameart.org/users/jerom
+- recolored for a limited palette
+
+- cloth pouch with drawstring from [LPC] Containers https://opengameart.org/content/lpc-containers
+- "[LPC] Containers by bluecarrot16, Lanea Zimmerman (Sharm), William Thompson, Tuomo Untinen (Reemax), Evert, Buch, Blarumyrran, n2liquid, Jetrel, Guido Bos, Hyptosis, Bonsaiheldin, NaRNeRZz, PriorBlue, Jerom, 7Soul, and Wolthera van Hövell tot Westerflier (TheraHedwig). See CREDITS-container.txt. You MUST include all information in this file."
+- recolored for a limited palette
