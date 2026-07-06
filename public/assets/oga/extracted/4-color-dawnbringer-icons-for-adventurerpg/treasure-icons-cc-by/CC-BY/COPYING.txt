@@ -1,0 +1,15 @@
+The following works in this package are released under CC-BY 3.0 https://creativecommons.org/licenses/by/3.0/
+
+- mushroom from "16x16, 16x24, 32x32 rpg enemies--updated" https://opengameart.org/content/16x16-16x24-32x32-rpg-enemies-updated
+- "Stephen Challener (Redshrike), hosted by OpenGameArt.org"
+- CC-BY-SA or OGA-BY 3.0
+- recolored for a limted palette
+
+- clover from 'Random Objects (From "PixelTime" Videos)' https://opengameart.org/content/random-objects-from-pixeltime-videos
+- by BizmasterStudios https://opengameart.org/users/bizmasterstudios
+- recolored for a limited palette
+
+- flask, ice crystal, and lightning bolt from "Whispers of Avalon: Item Icons" https://opengameart.org/content/whispers-of-avalon-item-icons
+- by Meway, Len Pabin, Auran, Silviyius http://s1.zetaboards.com/Whispers_of_Avalon/index/
+- GPL 2.0 or GPL 3.0 or CC-BY 3.0
+- recolored and shaded for a limited palette
